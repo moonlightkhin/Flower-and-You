@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flowers and You</title>
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky"></div>
+<main>
+<section id="start" class="active">
+  <h1>Flowers and You</h1>
+  <p>A little bouquet is waiting for you.</p>
+  <canvas class="scene" width="1000" height="900"></canvas>
+  <button data-go="fishing">Start game</button>
+  <button class="soft" data-go="collection">Flower collection</button>
+</section>
+
+<section id="fishing">
+  <h2>Catch a bouquet</h2>
+  <canvas class="scene" width="1000" height="900"></canvas>
+  <p id="msg" aria-live="polite"></p>
+  <div id="bar"><i id="zone"></i><b id="dot"></b></div>
+  <button id="catch">Catch</button>
+</section>
+
+<section id="reward">
+  <h2 id="r-head"></h2>
+  <div id="r-art"></div>
+  <h2 id="r-name"></h2>
+  <p id="r-rarity" class="tag"></p>
+  <p id="r-text"></p>
+  <p id="r-dup"></p>
+  <button data-go="dress">Continue</button>
+</section>
+
+<section id="dress">
+  <h2>Make it you</h2>
+  <canvas id="preview" width="700" height="700"></canvas>
+  <div id="hairs" class="grid"></div>
+  <div><button class="soft" id="g-on">Glasses</button> <button class="soft" id="g-off">No glasses</button></div>
+  <button data-go="card">Make my postcard</button>
+</section>
+
+<section id="card">
+  <h2>Your postcard</h2>
+  <canvas id="postcard"></canvas>
+  <p id="s-msg" aria-live="polite"></p>
+  <button id="save">Save postcard</button>
+  <button class="soft" data-go="start">Play again</button>
+  <img id="saved" alt="Your saved postcard" hidden>
+</section>
+
+<section id="collection">
+  <h2>Your flower collection</h2>
+  <p id="count"></p>
+  <div id="shelf" class="grid"></div>
+  <button data-go="start">Back</button>
+  <button class="soft" id="reset">Reset collection</button>
+</section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
